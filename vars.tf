@@ -1,0 +1,10 @@
+variable "region" {}
+variable "vpc_cidr" {}
+variable "vpc_name" {}
+variable "Public_subnet_cidr" {}
+variable "Private_subnet_cidr" {}
+variable "az" {}
+variable "ami" {}
+variable "key" {}
+variable "type" {}
+variable "env" {}

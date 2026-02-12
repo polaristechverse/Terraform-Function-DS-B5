@@ -1,0 +1,5 @@
+.terraform/*
+*.tfstate.*
+*.tfstate
+key.pem
+*.txt
